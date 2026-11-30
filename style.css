@@ -1,0 +1,278 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f8f5f6;
+    color: #292329;
+    line-height: 1.7;
+}
+
+/* CABEÇALHO */
+
+header {
+    background: #171317;
+    color: #ffffff;
+    padding: 25px 10%;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #40313b;
+    padding-bottom: 20px;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+.logo span {
+    color: #ed8eae;
+}
+
+.nav-text {
+    font-size: 12px;
+    letter-spacing: 2px;
+    color: #d8c6cf;
+}
+
+/* APRESENTAÇÃO */
+
+.hero {
+    padding: 75px 0 65px;
+    max-width: 750px;
+}
+
+.tag {
+    color: #f0a0ba;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    font-size: 46px;
+    margin: 15px 0;
+    color: #ffffff;
+}
+
+.hero h1 span {
+    color: #ed8eae;
+}
+
+.subtitle {
+    color: #d4c8ce;
+    font-size: 17px;
+}
+
+/* CONTEÚDO */
+
+main {
+    max-width: 950px;
+    margin: 45px auto;
+    padding: 0 25px;
+}
+
+section {
+    margin-bottom: 30px;
+}
+
+.intro,
+.topic,
+.comparison,
+.sources {
+    background: #ffffff;
+    padding: 35px;
+    border-radius: 12px;
+    border: 1px solid #eadde3;
+    box-shadow: 0 4px 15px rgba(40, 20, 30, 0.06);
+}
+
+h2 {
+    color: #33232d;
+    margin-bottom: 15px;
+    font-size: 25px;
+}
+
+/* TÓPICOS */
+
+.topic {
+    position: relative;
+    border-left: 4px solid #d66b91;
+}
+
+.number {
+    color: #c45d83;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.topic h2 {
+    margin-top: 5px;
+}
+
+.topic p {
+    margin-bottom: 15px;
+}
+
+.topic ul,
+.sources ul {
+    padding-left: 25px;
+    margin: 15px 0;
+}
+
+.topic li {
+    margin-bottom: 7px;
+}
+
+/* EXEMPLOS DE CÓDIGO */
+
+.code-box {
+    background: #211a20;
+    color: #f8eaf0;
+    padding: 22px;
+    border-radius: 9px;
+    border: 1px solid #48323f;
+    margin: 22px 0;
+    overflow-x: auto;
+}
+
+.code-label {
+    color: #f0a0ba;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+}
+
+pre {
+    margin-top: 15px;
+}
+
+code {
+    font-family: Consolas, monospace;
+    font-size: 14px;
+}
+
+/* CARTÕES DE VALORES */
+
+.values-grid,
+.comparison-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.value-card {
+    background: #fff0f4;
+    border: 1px solid #f0d1dd;
+    padding: 20px;
+    border-radius: 9px;
+}
+
+.value-card:nth-child(even) {
+    background: #fff9e9;
+    border-color: #f0e4bb;
+}
+
+.value-card h3,
+.comparison-grid h3 {
+    color: #b94e78;
+    margin-bottom: 5px;
+}
+
+.value-card code {
+    display: inline-block;
+    margin-top: 10px;
+    color: #694052;
+}
+
+/* DESTAQUES */
+
+.highlight {
+    background: #fff0f4;
+    padding: 15px;
+    border-radius: 8px;
+    border-left: 3px solid #d66b91;
+}
+
+/* COMPARAÇÃO */
+
+.comparison-grid > div {
+    background: #fff0f4;
+    padding: 22px;
+    border-radius: 9px;
+    border: 1px solid #f0d1dd;
+}
+
+.comparison-grid > div:nth-child(even) {
+    background: #fff9e9;
+    border-color: #f0e4bb;
+}
+
+.comparison-grid > div:nth-child(even) h3 {
+    color: #a17b35;
+}
+
+/* FONTES */
+
+.sources a {
+    color: #bd557d;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.sources a:hover {
+    text-decoration: underline;
+}
+
+/* RODAPÉ */
+
+footer {
+    background: #171317;
+    color: #e8d7df;
+    text-align: center;
+    padding: 25px;
+    font-size: 13px;
+}
+
+footer p:first-child {
+    color: #f0a0ba;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 600px) {
+    header {
+        padding: 20px 7%;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .values-grid,
+    .comparison-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .intro,
+    .topic,
+    .comparison,
+    .sources {
+        padding: 22px;
+    }
+
+    .nav-text {
+        font-size: 9px;
+    }
+}
